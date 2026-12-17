@@ -1,5 +1,7 @@
 # Venture Council Kit — Exact-Quote Evidence Verifier & 3-Judge Council Scorer
 
+[![mcptry](https://mcptry.com/badge/com.ironpebblelabs/storefront)](https://mcptry.com/servers/com.ironpebblelabs/storefront)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3b82f6.svg)](pyproject.toml)
 
