@@ -1,0 +1,22 @@
+{
+  "idea_title": "Inverse targeting (--exclude) CLI & CI guardrail for Terraform/OpenTofu",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "metric_type": "review_count",
+      "value": 1541,
+      "unit": "upvotes",
+      "status": "VERIFIED",
+      "source_url": "https://github.com/hashicorp/terraform/issues/2253",
+      "exact_quote": "1541 thumbs up reactions on issue body"
+    },
+    {
+      "claim_id": "C2",
+      "metric_type": "buyer_paid",
+      "value": 0,
+      "unit": "USD",
+      "status": "UNVERIFIABLE",
+      "blocker_reason": "GitHub issue snapshot contains no payment processor receipt."
+    }
+  ]
+}

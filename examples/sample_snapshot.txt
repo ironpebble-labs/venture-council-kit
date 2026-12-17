@@ -1,0 +1,4 @@
+GitHub Issue #2253: feature request: inverse targeting / exclude for Terraform plans.
+Reactions: 1541 thumbs up reactions on issue body.
+Comment upvotes: 361 thumbs up on inverse targeting proposal.
+No pricing or checkout information present on this page.
